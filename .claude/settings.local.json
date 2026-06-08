@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node -e \"const { GoogleGenerativeAI } = require\\('@google/generative-ai'\\); console.log\\('Gemini SDK loaded OK'\\);\")",
+      "Bash(npm run *)"
+    ]
+  }
+}

@@ -1,0 +1,1975 @@
+{
+  "numFailedTestSuites": 2,
+  "numFailedTests": 5,
+  "numPassedTestSuites": 13,
+  "numPassedTests": 107,
+  "numPendingTestSuites": 0,
+  "numPendingTests": 0,
+  "numRuntimeErrorTestSuites": 0,
+  "numTodoTests": 0,
+  "numTotalTestSuites": 15,
+  "numTotalTests": 112,
+  "openHandles": [],
+  "snapshot": {
+    "added": 0,
+    "didUpdate": false,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0
+  },
+  "startTime": 1778498014359,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["STC-RBAC-DEF-001/B – CASL flattened permissions"],
+          "duration": 296,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-RBAC-DEF-001/B – CASL flattened permissions GET /api/v1/kine/me – returns permissions array",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 75,
+          "retryReasons": [],
+          "startAt": 1778498018667,
+          "status": "passed",
+          "title": "GET /api/v1/kine/me – returns permissions array"
+        },
+        {
+          "ancestorTitles": ["STC-RBAC-DEF-001/B – CASL flattened permissions"],
+          "duration": 245,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-RBAC-DEF-001/B – CASL flattened permissions permissions contain valid CASL structure",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 109,
+          "retryReasons": [],
+          "startAt": 1778498018965,
+          "status": "passed",
+          "title": "permissions contain valid CASL structure"
+        },
+        {
+          "ancestorTitles": ["STC-RBAC-DEF-001/B – CASL flattened permissions"],
+          "duration": 180,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-RBAC-DEF-001/B – CASL flattened permissions GET /api/v1/kine/me – unauthorized without token",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498019211,
+          "status": "passed",
+          "title": "GET /api/v1/kine/me – unauthorized without token"
+        },
+        {
+          "ancestorTitles": ["STC-RBAC-CASL-001/B – SUPER_ADMIN wildcard"],
+          "duration": 201,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-RBAC-CASL-001/B – SUPER_ADMIN wildcard SUPER_ADMIN can access protected root endpoint",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498020896,
+          "status": "passed",
+          "title": "SUPER_ADMIN can access protected root endpoint"
+        },
+        {
+          "ancestorTitles": ["STC-RBAC-CASL-001/B – SUPER_ADMIN wildcard"],
+          "duration": 184,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-RBAC-CASL-001/B – SUPER_ADMIN wildcard Kine cannot access SUPER_ADMIN endpoint",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498021100,
+          "status": "passed",
+          "title": "Kine cannot access SUPER_ADMIN endpoint"
+        },
+        {
+          "ancestorTitles": ["STC-RBAC-CASL-001/B – SUPER_ADMIN wildcard"],
+          "duration": 293,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-RBAC-CASL-001/B – SUPER_ADMIN wildcard Admin /me exposes wildcard permissions",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498021285,
+          "status": "passed",
+          "title": "Admin /me exposes wildcard permissions"
+        },
+        {
+          "ancestorTitles": ["STC-RBAC-OWN-001/B – Cross-kine isolation"],
+          "duration": 253,
+          "failing": false,
+          "failureDetails": [
+            {
+              "matcherResult": {
+                "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m400\u001b[39m\nReceived array: \u001b[31m[200, 201]\u001b[39m",
+                "pass": false
+              }
+            }
+          ],
+          "failureMessages": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m400\u001b[39m\nReceived array: \u001b[31m[200, 201]\u001b[39m\n    at Object.toContain (D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\rbac\\rbac.casl.test.js:224:24)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)"
+          ],
+          "fullName": "STC-RBAC-OWN-001/B – Cross-kine isolation Kine A creates patient",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "startAt": 1778498023877,
+          "status": "failed",
+          "title": "Kine A creates patient"
+        },
+        {
+          "ancestorTitles": ["STC-RBAC-OWN-001/B – Cross-kine isolation"],
+          "duration": 1,
+          "failing": false,
+          "failureDetails": [
+            {
+              "matcherResult": {
+                "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeDefined\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mundefined\u001b[39m",
+                "pass": false
+              }
+            }
+          ],
+          "failureMessages": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeDefined\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mundefined\u001b[39m\n    at Object.toBeDefined (D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\rbac\\rbac.casl.test.js:234:23)\n    at Promise.finally.completed (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:1557:28)\n    at new Promise (<anonymous>)\n    at callAsyncCircusFn (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:1497:10)\n    at _callCircusTest (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:1007:40)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _runTest (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:947:3)\n    at D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:849:7\n    at _runTestsForDescribeBlock (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:862:11)\n    at _runTestsForDescribeBlock (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:857:11)\n    at run (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:761:3)\n    at runAndTransformResultsToJestFormat (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:1918:21)\n    at jestAdapter (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\runner.js:101:19)\n    at runTestInternal (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-runner\\build\\index.js:275:16)\n    at runTest (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-runner\\build\\index.js:343:7)"
+          ],
+          "fullName": "STC-RBAC-OWN-001/B – Cross-kine isolation Kine B cannot read patient from Kine A",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "startAt": 1778498024149,
+          "status": "failed",
+          "title": "Kine B cannot read patient from Kine A"
+        },
+        {
+          "ancestorTitles": ["STC-RBAC-OWN-001/B – Cross-kine isolation"],
+          "duration": 1,
+          "failing": false,
+          "failureDetails": [
+            {
+              "matcherResult": {
+                "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeDefined\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mundefined\u001b[39m",
+                "pass": false
+              }
+            }
+          ],
+          "failureMessages": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeDefined\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mundefined\u001b[39m\n    at Object.toBeDefined (D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\rbac\\rbac.casl.test.js:252:23)\n    at Promise.finally.completed (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:1557:28)\n    at new Promise (<anonymous>)\n    at callAsyncCircusFn (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:1497:10)\n    at _callCircusTest (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:1007:40)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _runTest (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:947:3)\n    at D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:849:7\n    at _runTestsForDescribeBlock (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:862:11)\n    at _runTestsForDescribeBlock (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:857:11)\n    at run (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:761:3)\n    at runAndTransformResultsToJestFormat (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\jestAdapterInit.js:1918:21)\n    at jestAdapter (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-circus\\build\\runner.js:101:19)\n    at runTestInternal (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-runner\\build\\index.js:275:16)\n    at runTest (D:\\Users\\users\\Desktop\\api-testing-supertest\\node_modules\\jest-runner\\build\\index.js:343:7)"
+          ],
+          "fullName": "STC-RBAC-OWN-001/B – Cross-kine isolation Kine B cannot update patient from Kine A",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "startAt": 1778498024155,
+          "status": "failed",
+          "title": "Kine B cannot update patient from Kine A"
+        },
+        {
+          "ancestorTitles": [
+            "STC-RBAC-FALLBK-002/B – Redis fallback consistency"
+          ],
+          "duration": 372,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-RBAC-FALLBK-002/B – Redis fallback consistency permissions remain identical across repeated /me calls",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498025228,
+          "status": "passed",
+          "title": "permissions remain identical across repeated /me calls"
+        },
+        {
+          "ancestorTitles": [
+            "STC-RBAC-FALLBK-002/B – Redis fallback consistency"
+          ],
+          "duration": 9,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-RBAC-FALLBK-002/B – Redis fallback consistency MANUAL – Redis fallback validation",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "startAt": 1778498025601,
+          "status": "passed",
+          "title": "MANUAL – Redis fallback validation"
+        }
+      ],
+      "endTime": 1778498025646,
+      "message": "\u001b[1m\u001b[31m  \u001b[1m● \u001b[22m\u001b[1mSTC-RBAC-OWN-001/B – Cross-kine isolation › Kine A creates patient\u001b[39m\u001b[22m\n\n    \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\n    Expected value: \u001b[32m400\u001b[39m\n    Received array: \u001b[31m[200, 201]\u001b[39m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[0m \u001b[90m 222 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(res\u001b[33m.\u001b[39mbody\u001b[33m,\u001b[39m \u001b[36mnull\u001b[39m\u001b[33m,\u001b[39m \u001b[35m2\u001b[39m))\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 223 |\u001b[39m\u001b[22m\n\u001b[2m    \u001b[31m\u001b[1m>\u001b[22m\u001b[2m\u001b[39m\u001b[90m 224 |\u001b[39m     expect([\u001b[35m200\u001b[39m\u001b[33m,\u001b[39m \u001b[35m201\u001b[39m])\u001b[33m.\u001b[39mtoContain(res\u001b[33m.\u001b[39mstatusCode)\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m     |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[2m\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 225 |\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 226 |\u001b[39m     patientId \u001b[33m=\u001b[39m extractId(res\u001b[33m.\u001b[39mbody)\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 227 |\u001b[39m\u001b[0m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[2mat Object.toContain (\u001b[22m\u001b[2m\u001b[0m\u001b[36mTests/rbac/rbac.casl.test.js\u001b[39m\u001b[0m\u001b[2m:224:24)\u001b[22m\u001b[2m\u001b[22m\n\n\u001b[1m\u001b[31m  \u001b[1m● \u001b[22m\u001b[1mSTC-RBAC-OWN-001/B – Cross-kine isolation › Kine B cannot read patient from Kine A\u001b[39m\u001b[22m\n\n    \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeDefined\u001b[2m()\u001b[22m\n\n    Received: \u001b[31mundefined\u001b[39m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[0m \u001b[90m 232 |\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 233 |\u001b[39m   test(\u001b[32m\"Kine B cannot read patient from Kine A\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\u001b[22m\n\u001b[2m    \u001b[31m\u001b[1m>\u001b[22m\u001b[2m\u001b[39m\u001b[90m 234 |\u001b[39m     expect(patientId)\u001b[33m.\u001b[39mtoBeDefined()\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m     |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[2m\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 235 |\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 236 |\u001b[39m     \u001b[36mconst\u001b[39m res \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m request(\u001b[33mBASE_URL\u001b[39m)\u001b[22m\n\u001b[2m     \u001b[90m 237 |\u001b[39m       \u001b[33m.\u001b[39m\u001b[36mget\u001b[39m(\u001b[32m`/api/v1/kine/patients/${patientId}`\u001b[39m)\u001b[0m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[2mat Object.toBeDefined (\u001b[22m\u001b[2m\u001b[0m\u001b[36mTests/rbac/rbac.casl.test.js\u001b[39m\u001b[0m\u001b[2m:234:23)\u001b[22m\u001b[2m\u001b[22m\n\n\u001b[1m\u001b[31m  \u001b[1m● \u001b[22m\u001b[1mSTC-RBAC-OWN-001/B – Cross-kine isolation › Kine B cannot update patient from Kine A\u001b[39m\u001b[22m\n\n    \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeDefined\u001b[2m()\u001b[22m\n\n    Received: \u001b[31mundefined\u001b[39m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[0m \u001b[90m 250 |\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 251 |\u001b[39m   test(\u001b[32m\"Kine B cannot update patient from Kine A\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\u001b[22m\n\u001b[2m    \u001b[31m\u001b[1m>\u001b[22m\u001b[2m\u001b[39m\u001b[90m 252 |\u001b[39m     expect(patientId)\u001b[33m.\u001b[39mtoBeDefined()\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m     |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[2m\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 253 |\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 254 |\u001b[39m     \u001b[36mconst\u001b[39m res \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m request(\u001b[33mBASE_URL\u001b[39m)\u001b[22m\n\u001b[2m     \u001b[90m 255 |\u001b[39m       \u001b[33m.\u001b[39mput(\u001b[32m`/api/v1/kine/patients/${patientId}`\u001b[39m)\u001b[0m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[2mat Object.toBeDefined (\u001b[22m\u001b[2m\u001b[0m\u001b[36mTests/rbac/rbac.casl.test.js\u001b[39m\u001b[0m\u001b[2m:252:23)\u001b[22m\u001b[2m\u001b[22m\n",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\rbac\\rbac.casl.test.js",
+      "startTime": 1778498015126,
+      "status": "failed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["PATIENT AUTH TESTS"],
+          "duration": 436,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PATIENT AUTH TESTS STC-AUTH-PAT-001/B – Nominal Patient login",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 4,
+          "retryReasons": [],
+          "startAt": 1778498025954,
+          "status": "passed",
+          "title": "STC-AUTH-PAT-001/B – Nominal Patient login"
+        },
+        {
+          "ancestorTitles": ["PATIENT AUTH TESTS"],
+          "duration": 397,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PATIENT AUTH TESTS STC-AUTH-PAT-002/B – 401 invalid credentials",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498026392,
+          "status": "passed",
+          "title": "STC-AUTH-PAT-002/B – 401 invalid credentials"
+        },
+        {
+          "ancestorTitles": [],
+          "duration": 197,
+          "failing": false,
+          "failureDetails": [
+            {
+              "matcherResult": {
+                "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m401\u001b[39m\nReceived array: \u001b[31m[200, 201]\u001b[39m",
+                "pass": false
+              }
+            }
+          ],
+          "failureMessages": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m401\u001b[39m\nReceived array: \u001b[31m[200, 201]\u001b[39m\n    at Object.toContain (D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\Auth\\auth.patient.test.js:66:22)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)"
+          ],
+          "fullName": "STC-AUTH-OAUTH-001/B – Google OIDC login",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "startAt": 1778498026791,
+          "status": "failed",
+          "title": "STC-AUTH-OAUTH-001/B – Google OIDC login"
+        },
+        {
+          "ancestorTitles": [],
+          "duration": 196,
+          "failing": false,
+          "failureDetails": [
+            {
+              "matcherResult": {
+                "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m501\u001b[39m\nReceived array: \u001b[31m[200, 201]\u001b[39m",
+                "pass": false
+              }
+            }
+          ],
+          "failureMessages": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m501\u001b[39m\nReceived array: \u001b[31m[200, 201]\u001b[39m\n    at Object.toContain (D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\Auth\\auth.patient.test.js:94:22)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)"
+          ],
+          "fullName": "STC-AUTH-OAUTH-002/B – Apple login",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "startAt": 1778498026996,
+          "status": "failed",
+          "title": "STC-AUTH-OAUTH-002/B – Apple login"
+        },
+        {
+          "ancestorTitles": [],
+          "duration": 193,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-AUTH-OAUTH-003/B – invalid Google token → 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498027194,
+          "status": "passed",
+          "title": "STC-AUTH-OAUTH-003/B – invalid Google token → 401"
+        },
+        {
+          "ancestorTitles": [],
+          "duration": 214,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-AUTH-OAUTH-004/B – account mismatch",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498027388,
+          "status": "passed",
+          "title": "STC-AUTH-OAUTH-004/B – account mismatch"
+        }
+      ],
+      "endTime": 1778498027623,
+      "message": "\u001b[1m\u001b[31m  \u001b[1m● \u001b[22m\u001b[1mSTC-AUTH-OAUTH-001/B – Google OIDC login\u001b[39m\u001b[22m\n\n    \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\n    Expected value: \u001b[32m401\u001b[39m\n    Received array: \u001b[31m[200, 201]\u001b[39m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[0m \u001b[90m 64 |\u001b[39m   console\u001b[33m.\u001b[39mlog(\u001b[32m\"BODY:\"\u001b[39m\u001b[33m,\u001b[39m res\u001b[33m.\u001b[39mbody)\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 65 |\u001b[39m\u001b[22m\n\u001b[2m    \u001b[31m\u001b[1m>\u001b[22m\u001b[2m\u001b[39m\u001b[90m 66 |\u001b[39m   expect([\u001b[35m200\u001b[39m\u001b[33m,\u001b[39m \u001b[35m201\u001b[39m])\u001b[33m.\u001b[39mtoContain(res\u001b[33m.\u001b[39mstatusCode)\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[2m\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 67 |\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 68 |\u001b[39m   expect(res\u001b[33m.\u001b[39mbody)\u001b[33m.\u001b[39mtoHaveProperty(\u001b[32m\"accessToken\"\u001b[39m)\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 69 |\u001b[39m   expect(res\u001b[33m.\u001b[39mbody)\u001b[33m.\u001b[39mtoHaveProperty(\u001b[32m\"refreshToken\"\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[2mat Object.toContain (\u001b[22m\u001b[2m\u001b[0m\u001b[36mTests/Auth/auth.patient.test.js\u001b[39m\u001b[0m\u001b[2m:66:22)\u001b[22m\u001b[2m\u001b[22m\n\n\u001b[1m\u001b[31m  \u001b[1m● \u001b[22m\u001b[1mSTC-AUTH-OAUTH-002/B – Apple login\u001b[39m\u001b[22m\n\n    \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\n    Expected value: \u001b[32m501\u001b[39m\n    Received array: \u001b[31m[200, 201]\u001b[39m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[0m \u001b[90m 92 |\u001b[39m   console\u001b[33m.\u001b[39mlog(\u001b[32m\"BODY:\"\u001b[39m\u001b[33m,\u001b[39m res\u001b[33m.\u001b[39mbody)\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 93 |\u001b[39m\u001b[22m\n\u001b[2m    \u001b[31m\u001b[1m>\u001b[22m\u001b[2m\u001b[39m\u001b[90m 94 |\u001b[39m   expect([\u001b[35m200\u001b[39m\u001b[33m,\u001b[39m \u001b[35m201\u001b[39m])\u001b[33m.\u001b[39mtoContain(res\u001b[33m.\u001b[39mstatusCode)\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[2m\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 95 |\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 96 |\u001b[39m   expect(res\u001b[33m.\u001b[39mbody)\u001b[33m.\u001b[39mtoHaveProperty(\u001b[32m\"accessToken\"\u001b[39m)\u001b[33m;\u001b[39m\u001b[22m\n\u001b[2m     \u001b[90m 97 |\u001b[39m   expect(res\u001b[33m.\u001b[39mbody)\u001b[33m.\u001b[39mtoHaveProperty(\u001b[32m\"refreshToken\"\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[2mat Object.toContain (\u001b[22m\u001b[2m\u001b[0m\u001b[36mTests/Auth/auth.patient.test.js\u001b[39m\u001b[0m\u001b[2m:94:22)\u001b[22m\u001b[2m\u001b[22m\n",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\Auth\\auth.patient.test.js",
+      "startTime": 1778498025790,
+      "status": "failed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["STC-PWD-CHANGE-001/B – Nominal change-password"],
+          "duration": 718,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-CHANGE-001/B – Nominal change-password POST /change-password returns 200 with correct currentPassword",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498028772,
+          "status": "passed",
+          "title": "POST /change-password returns 200 with correct currentPassword"
+        },
+        {
+          "ancestorTitles": ["STC-PWD-CHANGE-001/B – Nominal change-password"],
+          "duration": 447,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-CHANGE-001/B – Nominal change-password old password no longer works after change",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498029492,
+          "status": "passed",
+          "title": "old password no longer works after change"
+        },
+        {
+          "ancestorTitles": ["STC-PWD-CHANGE-001/B – Nominal change-password"],
+          "duration": 433,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-CHANGE-001/B – Nominal change-password new password logs in successfully after change",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498029941,
+          "status": "passed",
+          "title": "new password logs in successfully after change"
+        },
+        {
+          "ancestorTitles": ["STC-PWD-CHANGE-001/B – Nominal change-password"],
+          "duration": 814,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-CHANGE-001/B – Nominal change-password 400 PASSWORD_SAME_AS_OLD when new === current",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498030376,
+          "status": "passed",
+          "title": "400 PASSWORD_SAME_AS_OLD when new === current"
+        },
+        {
+          "ancestorTitles": ["STC-PWD-CHANGE-001/B – Nominal change-password"],
+          "duration": 913,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-CHANGE-001/B – Nominal change-password 401 when currentPassword is wrong",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498031192,
+          "status": "passed",
+          "title": "401 when currentPassword is wrong"
+        },
+        {
+          "ancestorTitles": ["STC-PWD-CHANGE-001/B – Nominal change-password"],
+          "duration": 224,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-CHANGE-001/B – Nominal change-password 401 when no Bearer token is provided",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498032106,
+          "status": "passed",
+          "title": "401 when no Bearer token is provided"
+        },
+        {
+          "ancestorTitles": ["STC-PWD-FORGOT-001/B – Nominal forgot-password"],
+          "duration": 673,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-FORGOT-001/B – Nominal forgot-password POST /forgot-password with a known email returns 200 + {success:true}",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498033429,
+          "status": "passed",
+          "title": "POST /forgot-password with a known email returns 200 + {success:true}"
+        },
+        {
+          "ancestorTitles": [
+            "STC-PWD-FORGOT-003/B – Anti-enumeration on unknown email"
+          ],
+          "duration": 254,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-FORGOT-003/B – Anti-enumeration on unknown email POST /forgot-password with unknown email still returns 200",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498034106,
+          "status": "passed",
+          "title": "POST /forgot-password with unknown email still returns 200"
+        },
+        {
+          "ancestorTitles": [
+            "STC-PWD-FORGOT-003/B – Anti-enumeration on unknown email"
+          ],
+          "duration": 1437,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-FORGOT-003/B – Anti-enumeration on unknown email response body is identical for known and unknown emails (no info leak)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498034362,
+          "status": "passed",
+          "title": "response body is identical for known and unknown emails (no info leak)"
+        },
+        {
+          "ancestorTitles": [
+            "STC-PWD-FORGOT-004/B – Rate limit on forgot-password (5 req/hour/email)"
+          ],
+          "duration": 1288,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-FORGOT-004/B – Rate limit on forgot-password (5 req/hour/email) 6th request within the window returns 429 RATE_LIMITED",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498035802,
+          "status": "passed",
+          "title": "6th request within the window returns 429 RATE_LIMITED"
+        },
+        {
+          "ancestorTitles": [
+            "STC-PWD-VERIFY-004/B – verify-code returns 400 on expired/invalid code"
+          ],
+          "duration": 1907,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-VERIFY-004/B – verify-code returns 400 on expired/invalid code wrong code on a known email returns 400 with a failure code",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498037093,
+          "status": "passed",
+          "title": "wrong code on a known email returns 400 with a failure code"
+        },
+        {
+          "ancestorTitles": [
+            "STC-PWD-VERIFY-004/B – verify-code returns 400 on expired/invalid code"
+          ],
+          "duration": 196,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PWD-VERIFY-004/B – verify-code returns 400 on expired/invalid code code submitted for an email with no active reset returns 400",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498039002,
+          "status": "passed",
+          "title": "code submitted for an email with no active reset returns 400"
+        }
+      ],
+      "endTime": 1778498039205,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\Pwd\\pwd.test.js",
+      "startTime": 1778498027679,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines"],
+          "duration": 461,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines POST – creates a Kine L1 identity (no profile, no invitation email)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498040394,
+          "status": "passed",
+          "title": "POST – creates a Kine L1 identity (no profile, no invitation email)"
+        },
+        {
+          "ancestorTitles": ["STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines"],
+          "duration": 809,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines GET – lists active kines (200 + array)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498040858,
+          "status": "passed",
+          "title": "GET – lists active kines (200 + array)"
+        },
+        {
+          "ancestorTitles": ["STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines"],
+          "duration": 232,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines GET /:id – returns kine detail (L1 + profiles)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498041670,
+          "status": "passed",
+          "title": "GET /:id – returns kine detail (L1 + profiles)"
+        },
+        {
+          "ancestorTitles": ["STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines"],
+          "duration": 208,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines GET /:id – 404 when kine does not exist",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498041906,
+          "status": "passed",
+          "title": "GET /:id – 404 when kine does not exist"
+        },
+        {
+          "ancestorTitles": ["STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines"],
+          "duration": 274,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines PUT /:id – updates L1 fields (lastName, phone)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498042131,
+          "status": "passed",
+          "title": "PUT /:id – updates L1 fields (lastName, phone)"
+        },
+        {
+          "ancestorTitles": ["STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines"],
+          "duration": 201,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines PUT /:id – 404 when kine does not exist",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498042407,
+          "status": "passed",
+          "title": "PUT /:id – 404 when kine does not exist"
+        },
+        {
+          "ancestorTitles": ["STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines"],
+          "duration": 206,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines DELETE /:id – soft-deletes (status → INACTIVE)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498042611,
+          "status": "passed",
+          "title": "DELETE /:id – soft-deletes (status → INACTIVE)"
+        },
+        {
+          "ancestorTitles": ["STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines"],
+          "duration": 204,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-001/B – CRUD /api/admin/v1/kines GET /kines – 401/403 without auth token",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498042820,
+          "status": "passed",
+          "title": "GET /kines – 401/403 without auth token"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins"
+          ],
+          "duration": 461,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins POST – creates a new admin (password bcrypt-hashed)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498043295,
+          "status": "passed",
+          "title": "POST – creates a new admin (password bcrypt-hashed)"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins"
+          ],
+          "duration": 415,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins POST – 409 EMAIL_ALREADY_USED when email is taken",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498043759,
+          "status": "passed",
+          "title": "POST – 409 EMAIL_ALREADY_USED when email is taken"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins"
+          ],
+          "duration": 213,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins GET – lists admins (200 + array)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498044175,
+          "status": "passed",
+          "title": "GET – lists admins (200 + array)"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins"
+          ],
+          "duration": 217,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins GET /:id – returns admin detail",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498044389,
+          "status": "passed",
+          "title": "GET /:id – returns admin detail"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins"
+          ],
+          "duration": 281,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins PUT /:id – updates L1 fields (firstName)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498044607,
+          "status": "passed",
+          "title": "PUT /:id – updates L1 fields (firstName)"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins"
+          ],
+          "duration": 416,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins PATCH /:id/status – toggles ACTIVE ↔ INACTIVE",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498044889,
+          "status": "passed",
+          "title": "PATCH /:id/status – toggles ACTIVE ↔ INACTIVE"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins"
+          ],
+          "duration": 205,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-002/B – CRUD /api/admin/v1/admins DELETE /:id – soft-deletes the admin",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498045306,
+          "status": "passed",
+          "title": "DELETE /:id – soft-deletes the admin"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-CRUD-003/B – soft-delete releases professionalNumber"
+          ],
+          "duration": 1611,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-003/B – soft-delete releases professionalNumber number is blocked while kine A is ACTIVE, free after soft-delete",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 5,
+          "retryReasons": [],
+          "startAt": 1778498045514,
+          "status": "passed",
+          "title": "number is blocked while kine A is ACTIVE, free after soft-delete"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-CRUD-004/B – anti-enumeration: INACTIVE admin login → 401"
+          ],
+          "duration": 1085,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-CRUD-004/B – anti-enumeration: INACTIVE admin login → 401 INACTIVE admin gets 401 INVALID_CREDENTIALS (not 403)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 5,
+          "retryReasons": [],
+          "startAt": 1778498047423,
+          "status": "passed",
+          "title": "INACTIVE admin gets 401 INVALID_CREDENTIALS (not 403)"
+        }
+      ],
+      "endTime": 1778498048511,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\Admin\\crud.admin.test.js",
+      "startTime": 1778498039305,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 873,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-GEN-001/B – generate MEMBER invitation",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 4,
+          "retryReasons": [],
+          "startAt": 1778498049685,
+          "status": "passed",
+          "title": "STC-INVIT-GEN-001/B – generate MEMBER invitation"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 649,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-GEN-005/B – patient token cannot generate invitation",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498050561,
+          "status": "passed",
+          "title": "STC-INVIT-GEN-005/B – patient token cannot generate invitation"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 963,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-GEN-002/B – preview valid invitation",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 4,
+          "retryReasons": [],
+          "startAt": 1778498051212,
+          "status": "passed",
+          "title": "STC-INVIT-GEN-002/B – preview valid invitation"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 1443,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ACCEPT-001/B – accept MEMBER invitation",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 5,
+          "retryReasons": [],
+          "startAt": 1778498052177,
+          "status": "passed",
+          "title": "STC-INVIT-ACCEPT-001/B – accept MEMBER invitation"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 900,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ACCEPT-003/B – reused invitation token rejected",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498053623,
+          "status": "passed",
+          "title": "STC-INVIT-ACCEPT-003/B – reused invitation token rejected"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 196,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ACCEPT-002/B – accept invalid token returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498054524,
+          "status": "passed",
+          "title": "STC-INVIT-ACCEPT-002/B – accept invalid token returns 401"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 671,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ACCEPT-004/B – invitation account mismatch returns 409",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498054721,
+          "status": "passed",
+          "title": "STC-INVIT-ACCEPT-004/B – invitation account mismatch returns 409"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 220,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ACCEPT-005/B – accept validation returns 400",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498055397,
+          "status": "passed",
+          "title": "STC-INVIT-ACCEPT-005/B – accept validation returns 400"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 210,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ACCEPT-006/B – corrupted JWT returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498055618,
+          "status": "passed",
+          "title": "STC-INVIT-ACCEPT-006/B – corrupted JWT returns 401"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 475,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ACCEPT-008/B – CGU not accepted returns 400",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498055834,
+          "status": "passed",
+          "title": "STC-INVIT-ACCEPT-008/B – CGU not accepted returns 400"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 499,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ACCEPT-007/B – ASSISTANT cannot submit professional number",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498056316,
+          "status": "passed",
+          "title": "STC-INVIT-ACCEPT-007/B – ASSISTANT cannot submit professional number"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 272,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ASST-001/B – invite ASSISTANT returns 201",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498056818,
+          "status": "passed",
+          "title": "STC-INVIT-ASST-001/B – invite ASSISTANT returns 201"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 860,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ATTACH-001/B – attach existing user to cabinet returns 409",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 4,
+          "retryReasons": [],
+          "startAt": 1778498057091,
+          "status": "passed",
+          "title": "STC-INVIT-ATTACH-001/B – attach existing user to cabinet returns 409"
+        },
+        {
+          "ancestorTitles": ["KINE INVITATION FLOW"],
+          "duration": 210,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE INVITATION FLOW STC-INVIT-ATTACH-003/B – attach invalid token returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498057952,
+          "status": "passed",
+          "title": "STC-INVIT-ATTACH-003/B – attach invalid token returns 401"
+        }
+      ],
+      "endTime": 1778498058166,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\invitations\\invitations.test.js",
+      "startTime": 1778498048585,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["ADMIN VERIFICATION TESTS"],
+          "duration": 1528,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "ADMIN VERIFICATION TESTS STC-VERIF-001/B – approve PENDING kine",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498058564,
+          "status": "passed",
+          "title": "STC-VERIF-001/B – approve PENDING kine"
+        },
+        {
+          "ancestorTitles": ["ADMIN VERIFICATION TESTS"],
+          "duration": 1031,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "ADMIN VERIFICATION TESTS STC-VERIF-002/B – reject PENDING kine with reason",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498060095,
+          "status": "passed",
+          "title": "STC-VERIF-002/B – reject PENDING kine with reason"
+        },
+        {
+          "ancestorTitles": ["ADMIN VERIFICATION TESTS"],
+          "duration": 1039,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "ADMIN VERIFICATION TESTS STC-VERIF-006/B – reject WITHOUT reason should fail",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498061130,
+          "status": "passed",
+          "title": "STC-VERIF-006/B – reject WITHOUT reason should fail"
+        },
+        {
+          "ancestorTitles": ["ADMIN VERIFICATION TESTS"],
+          "duration": 1317,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "ADMIN VERIFICATION TESTS STC-VERIF-003/B – list PENDING kines",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 6,
+          "retryReasons": [],
+          "startAt": 1778498062170,
+          "status": "passed",
+          "title": "STC-VERIF-003/B – list PENDING kines"
+        },
+        {
+          "ancestorTitles": ["ADMIN VERIFICATION TESTS"],
+          "duration": 1250,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "ADMIN VERIFICATION TESTS STC-VERIF-005/B – PATCH verification with kine token returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498063488,
+          "status": "passed",
+          "title": "STC-VERIF-005/B – PATCH verification with kine token returns 401"
+        },
+        {
+          "ancestorTitles": ["ADMIN VERIFICATION TESTS"],
+          "duration": 1026,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "ADMIN VERIFICATION TESTS STC-VERIF-007/B – GET verifications with kine token returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498064742,
+          "status": "passed",
+          "title": "STC-VERIF-007/B – GET verifications with kine token returns 401"
+        },
+        {
+          "ancestorTitles": ["ADMIN VERIFICATION TESTS"],
+          "duration": 1672,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "ADMIN VERIFICATION TESTS STC-VERIF-HISTORY-001/B – professional number reuse: blocked on active, allowed after soft-delete",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 5,
+          "retryReasons": [],
+          "startAt": 1778498065769,
+          "status": "passed",
+          "title": "STC-VERIF-HISTORY-001/B – professional number reuse: blocked on active, allowed after soft-delete"
+        }
+      ],
+      "endTime": 1778498067448,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\Admin\\verif.admin.test.js",
+      "startTime": 1778498058320,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "STC-RATE-LIMIT-002/B – Login rate limit (10/min, 11th → 429)"
+          ],
+          "duration": 4731,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-RATE-LIMIT-002/B – Login rate limit (10/min, 11th → 429) 11th login attempt within one minute returns 429 RATE_LIMITED",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 12,
+          "retryReasons": [],
+          "startAt": 1778498067871,
+          "status": "passed",
+          "title": "11th login attempt within one minute returns 429 RATE_LIMITED"
+        },
+        {
+          "ancestorTitles": [
+            "STC-RATE-LIMIT-002/B – Login rate limit (10/min, 11th → 429)"
+          ],
+          "duration": 822,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-RATE-LIMIT-002/B – Login rate limit (10/min, 11th → 429) rate limit does not affect a DIFFERENT email in the same window",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498072605,
+          "status": "passed",
+          "title": "rate limit does not affect a DIFFERENT email in the same window"
+        },
+        {
+          "ancestorTitles": [
+            "STC-TENANT-001/B – Tenant scope: kine only sees patients from their own cabinet"
+          ],
+          "duration": 276,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-TENANT-001/B – Tenant scope: kine only sees patients from their own cabinet Kine A's patient list contains the patient they created",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498075708,
+          "status": "passed",
+          "title": "Kine A's patient list contains the patient they created"
+        },
+        {
+          "ancestorTitles": [
+            "STC-TENANT-001/B – Tenant scope: kine only sees patients from their own cabinet"
+          ],
+          "duration": 206,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-TENANT-001/B – Tenant scope: kine only sees patients from their own cabinet Kine B's patient list does NOT contain kine A's patient",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498075987,
+          "status": "passed",
+          "title": "Kine B's patient list does NOT contain kine A's patient"
+        },
+        {
+          "ancestorTitles": [
+            "STC-TENANT-001/B – Tenant scope: kine only sees patients from their own cabinet"
+          ],
+          "duration": 15,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-TENANT-001/B – Tenant scope: kine only sees patients from their own cabinet Kine B cannot read kine A's patient by ID (403 or 404)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "startAt": 1778498076194,
+          "status": "passed",
+          "title": "Kine B cannot read kine A's patient by ID (403 or 404)"
+        },
+        {
+          "ancestorTitles": [
+            "STC-TENANT-001/B – Tenant scope: kine only sees patients from their own cabinet"
+          ],
+          "duration": 181,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-TENANT-001/B – Tenant scope: kine only sees patients from their own cabinet source=real filter returns only real patients within kine A's cabinet",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498076210,
+          "status": "passed",
+          "title": "source=real filter returns only real patients within kine A's cabinet"
+        },
+        {
+          "ancestorTitles": [
+            "STC-TENANT-001/B – Tenant scope: kine only sees patients from their own cabinet"
+          ],
+          "duration": 179,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-TENANT-001/B – Tenant scope: kine only sees patients from their own cabinet GET /kine/patients without token returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498076392,
+          "status": "passed",
+          "title": "GET /kine/patients without token returns 401"
+        }
+      ],
+      "endTime": 1778498076574,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\rbac\\rate.tenant.test.js",
+      "startTime": 1778498067645,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["PROFILE ADD FLOW"],
+          "duration": 1167,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE ADD FLOW STC-PROFILE-ADD-001/B – create STUDENT profile",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498076874,
+          "status": "passed",
+          "title": "STC-PROFILE-ADD-001/B – create STUDENT profile"
+        },
+        {
+          "ancestorTitles": ["PROFILE ADD FLOW"],
+          "duration": 1338,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE ADD FLOW STC-PROFILE-ADD-004/B – duplicate profile returns 409",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498078043,
+          "status": "passed",
+          "title": "STC-PROFILE-ADD-004/B – duplicate profile returns 409"
+        },
+        {
+          "ancestorTitles": ["PROFILE ADD FLOW"],
+          "duration": 1177,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE ADD FLOW STC-PROFILE-ADD-009/B – STUDENT profile creation a verifier avec ahmed",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498079382,
+          "status": "passed",
+          "title": "STC-PROFILE-ADD-009/B – STUDENT profile creation a verifier avec ahmed"
+        },
+        {
+          "ancestorTitles": ["PROFILE ADD FLOW"],
+          "duration": 1086,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE ADD FLOW STC-PROFILE-ADD-010/B – LIBERAL profile creation",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498080560,
+          "status": "passed",
+          "title": "STC-PROFILE-ADD-010/B – LIBERAL profile creation"
+        },
+        {
+          "ancestorTitles": ["PROFILE ADD FLOW"],
+          "duration": 181,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE ADD FLOW PROFILE-ADD – without token returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498081647,
+          "status": "passed",
+          "title": "PROFILE-ADD – without token returns 401"
+        },
+        {
+          "ancestorTitles": ["PROFILE ADD FLOW"],
+          "duration": 685,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE ADD FLOW PROFILE-ADD – without X-Profile-Id returns 400/401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498081829,
+          "status": "passed",
+          "title": "PROFILE-ADD – without X-Profile-Id returns 400/401"
+        },
+        {
+          "ancestorTitles": ["PROFILE ADD FLOW"],
+          "duration": 764,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE ADD FLOW STC-PROFILE-ADD-005/B – invalid payload returns 400",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498082516,
+          "status": "passed",
+          "title": "STC-PROFILE-ADD-005/B – invalid payload returns 400"
+        }
+      ],
+      "endTime": 1778498083284,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\profile\\profile.add.test.js",
+      "startTime": 1778498076601,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["PROFILE SELECT FLOW"],
+          "duration": 749,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE SELECT FLOW STC-PROFILE-SELECT-001/B – select profile success",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498083629,
+          "status": "passed",
+          "title": "STC-PROFILE-SELECT-001/B – select profile success"
+        },
+        {
+          "ancestorTitles": ["PROFILE SELECT FLOW"],
+          "duration": 728,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE SELECT FLOW STC-PROFILE-SELECT-002/B – permissions resolved",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498084379,
+          "status": "passed",
+          "title": "STC-PROFILE-SELECT-002/B – permissions resolved"
+        },
+        {
+          "ancestorTitles": ["PROFILE SELECT FLOW"],
+          "duration": 179,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE SELECT FLOW STC-PROFILE-SELECT-004/B – missing token returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498085108,
+          "status": "passed",
+          "title": "STC-PROFILE-SELECT-004/B – missing token returns 401"
+        },
+        {
+          "ancestorTitles": ["PROFILE SELECT FLOW"],
+          "duration": 783,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE SELECT FLOW STC-PROFILE-SELECT-005/B – invalid profileId format",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498085288,
+          "status": "passed",
+          "title": "STC-PROFILE-SELECT-005/B – invalid profileId format"
+        },
+        {
+          "ancestorTitles": ["PROFILE SELECT FLOW"],
+          "duration": 5019,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "PROFILE SELECT FLOW STC-PROFILE-SELECT-009/B – selected profile active in /me",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498086072,
+          "status": "passed",
+          "title": "STC-PROFILE-SELECT-009/B – selected profile active in /me"
+        }
+      ],
+      "endTime": 1778498091093,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\profile\\profile.select.test.js",
+      "startTime": 1778498083398,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["KINE SOLO REGISTRATION TESTS"],
+          "duration": 435,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE SOLO REGISTRATION TESTS STC-REGISTER-SOLO-001/B – Nominal solo registration",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 4,
+          "retryReasons": [],
+          "startAt": 1778498091331,
+          "status": "passed",
+          "title": "STC-REGISTER-SOLO-001/B – Nominal solo registration"
+        },
+        {
+          "ancestorTitles": ["KINE SOLO REGISTRATION TESTS"],
+          "duration": 606,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE SOLO REGISTRATION TESTS STC-REGISTER-SOLO-003/B – professional number already used",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498091770,
+          "status": "passed",
+          "title": "STC-REGISTER-SOLO-003/B – professional number already used"
+        },
+        {
+          "ancestorTitles": ["KINE SOLO REGISTRATION TESTS"],
+          "duration": 198,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE SOLO REGISTRATION TESTS STC-REGISTER-SOLO-004/B – email already exists",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498092377,
+          "status": "passed",
+          "title": "STC-REGISTER-SOLO-004/B – email already exists"
+        },
+        {
+          "ancestorTitles": ["KINE SOLO REGISTRATION TESTS"],
+          "duration": 230,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE SOLO REGISTRATION TESTS STC-REGISTER-SOLO-005/B – invalid DTO",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498092576,
+          "status": "passed",
+          "title": "STC-REGISTER-SOLO-005/B – invalid DTO"
+        },
+        {
+          "ancestorTitles": ["KINE SOLO REGISTRATION TESTS"],
+          "duration": 11,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "KINE SOLO REGISTRATION TESTS STC-REGISTER-SOLO-006/B – soft delete reuse",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "startAt": 1778498092807,
+          "status": "passed",
+          "title": "STC-REGISTER-SOLO-006/B – soft delete reuse"
+        }
+      ],
+      "endTime": 1778498092822,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\register\\kine.register.test.js",
+      "startTime": 1778498091122,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-RBAC-001/B – RBAC CRUD & Security need to have 3 stc separated testes create , update , delete "
+          ],
+          "duration": 718,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-RBAC-001/B – RBAC CRUD & Security need to have 3 stc separated testes create , update , delete  Should return 403 when a Kine attempts to list roles",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498093894,
+          "status": "passed",
+          "title": "Should return 403 when a Kine attempts to list roles"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-RBAC-001/B – RBAC CRUD & Security need to have 3 stc separated testes create , update , delete "
+          ],
+          "duration": 184,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-RBAC-001/B – RBAC CRUD & Security need to have 3 stc separated testes create , update , delete  Step 1: CREATE a custom role",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498094616,
+          "status": "passed",
+          "title": "Step 1: CREATE a custom role"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-RBAC-001/B – RBAC CRUD & Security need to have 3 stc separated testes create , update , delete "
+          ],
+          "duration": 177,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-RBAC-001/B – RBAC CRUD & Security need to have 3 stc separated testes create , update , delete  Step 2: UPDATE the custom role",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498094801,
+          "status": "passed",
+          "title": "Step 2: UPDATE the custom role"
+        },
+        {
+          "ancestorTitles": [
+            "STC-ADMIN-RBAC-001/B – RBAC CRUD & Security need to have 3 stc separated testes create , update , delete "
+          ],
+          "duration": 177,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-ADMIN-RBAC-001/B – RBAC CRUD & Security need to have 3 stc separated testes create , update , delete  Step 3: DELETE (Soft-delete) the custom role",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498094981,
+          "status": "passed",
+          "title": "Step 3: DELETE (Soft-delete) the custom role"
+        }
+      ],
+      "endTime": 1778498095160,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\rbac\\rbac.admin.test.js",
+      "startTime": 1778498092951,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile"
+          ],
+          "duration": 322,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile Step 1 – select profile A returns 200 with permissions",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 100,
+          "retryReasons": [],
+          "startAt": 1778498095984,
+          "status": "passed",
+          "title": "Step 1 – select profile A returns 200 with permissions"
+        },
+        {
+          "ancestorTitles": [
+            "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile"
+          ],
+          "duration": 613,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile Step 2 – select profile B returns a DIFFERENT permission set (cache isolated)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 4,
+          "retryReasons": [],
+          "startAt": 1778498096308,
+          "status": "passed",
+          "title": "Step 2 – select profile B returns a DIFFERENT permission set (cache isolated)"
+        },
+        {
+          "ancestorTitles": [
+            "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile"
+          ],
+          "duration": 235,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile Step 3 – switching back to profile A returns identical permissions (cache stable)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498096922,
+          "status": "passed",
+          "title": "Step 3 – switching back to profile A returns identical permissions (cache stable)"
+        },
+        {
+          "ancestorTitles": [
+            "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile"
+          ],
+          "duration": 446,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile Step 4 – GET /me reflects the last selected profile",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 4,
+          "retryReasons": [],
+          "startAt": 1778498097159,
+          "status": "passed",
+          "title": "Step 4 – GET /me reflects the last selected profile"
+        },
+        {
+          "ancestorTitles": [
+            "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile"
+          ],
+          "duration": 198,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile Step 5 – calling a guarded endpoint without X-Profile-Id returns 400",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498097608,
+          "status": "passed",
+          "title": "Step 5 – calling a guarded endpoint without X-Profile-Id returns 400"
+        },
+        {
+          "ancestorTitles": [
+            "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile"
+          ],
+          "duration": 208,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "STC-PROFILE-SWITCH-001/B – Per-profile cache isolation on select-profile Step 6 – select-profile with a foreign / invalid profileId is rejected",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498097808,
+          "status": "passed",
+          "title": "Step 6 – select-profile with a foreign / invalid profileId is rejected"
+        }
+      ],
+      "endTime": 1778498098022,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\profile\\profile.switch.test.js",
+      "startTime": 1778498095213,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["SESSION / AUTH FLOW"],
+          "duration": 343,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "SESSION / AUTH FLOW STC-SESS-REFRESH-001/B – GET /me returns user + profile + permissions",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 7,
+          "retryReasons": [],
+          "startAt": 1778498098889,
+          "status": "passed",
+          "title": "STC-SESS-REFRESH-001/B – GET /me returns user + profile + permissions"
+        },
+        {
+          "ancestorTitles": ["SESSION / AUTH FLOW"],
+          "duration": 218,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "SESSION / AUTH FLOW STC-SESS-REFRESH-002/B – GET /me without token returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498099237,
+          "status": "passed",
+          "title": "STC-SESS-REFRESH-002/B – GET /me without token returns 401"
+        },
+        {
+          "ancestorTitles": ["SESSION / AUTH FLOW"],
+          "duration": 237,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "SESSION / AUTH FLOW STC-SESS-LOGOUT-001/B – refresh token rotation",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 4,
+          "retryReasons": [],
+          "startAt": 1778498099457,
+          "status": "passed",
+          "title": "STC-SESS-LOGOUT-001/B – refresh token rotation"
+        },
+        {
+          "ancestorTitles": ["SESSION / AUTH FLOW"],
+          "duration": 250,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "SESSION / AUTH FLOW STC-SESS-LOGOUT-002/B – invalid refresh token returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "startAt": 1778498099696,
+          "status": "passed",
+          "title": "STC-SESS-LOGOUT-002/B – invalid refresh token returns 401"
+        },
+        {
+          "ancestorTitles": ["SESSION / AUTH FLOW"],
+          "duration": 426,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "SESSION / AUTH FLOW STC-SESS-ME-001/B – logout invalidates session",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498099949,
+          "status": "passed",
+          "title": "STC-SESS-ME-001/B – logout invalidates session"
+        }
+      ],
+      "endTime": 1778498100379,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\session\\session.test.js",
+      "startTime": 1778498098170,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["AUTH KINE TESTS"],
+          "duration": 438,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "AUTH KINE TESTS STC-AUTH-KINE-001/B – Nominal Kine login",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 4,
+          "retryReasons": [],
+          "startAt": 1778498100655,
+          "status": "passed",
+          "title": "STC-AUTH-KINE-001/B – Nominal Kine login"
+        },
+        {
+          "ancestorTitles": ["AUTH KINE TESTS"],
+          "duration": 442,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "AUTH KINE TESTS STC-AUTH-KINE-003/B – 401 wrong password",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498101096,
+          "status": "passed",
+          "title": "STC-AUTH-KINE-003/B – 401 wrong password"
+        },
+        {
+          "ancestorTitles": ["AUTH KINE TESTS"],
+          "duration": 197,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "AUTH KINE TESTS STC-AUTH-KINE-004/B – Inactive account returns 401",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 3,
+          "retryReasons": [],
+          "startAt": 1778498101539,
+          "status": "passed",
+          "title": "STC-AUTH-KINE-004/B – Inactive account returns 401"
+        }
+      ],
+      "endTime": 1778498101738,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\Auth\\auth.kine.test.js",
+      "startTime": 1778498100422,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["AUTH ADMIN TESTS"],
+          "duration": 436,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "AUTH ADMIN TESTS STC-AUTH-ADMIN-001/B Super admin login approved",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 4,
+          "retryReasons": [],
+          "startAt": 1778498101950,
+          "status": "passed",
+          "title": "STC-AUTH-ADMIN-001/B Super admin login approved"
+        },
+        {
+          "ancestorTitles": ["AUTH ADMIN TESTS"],
+          "duration": 411,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "AUTH ADMIN TESTS STC-AUTH-ADMIN-011/B wrong password → 401 ⚠️ ajouter ce cas ",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "startAt": 1778498102388,
+          "status": "passed",
+          "title": "STC-AUTH-ADMIN-011/B wrong password → 401 ⚠️ ajouter ce cas "
+        },
+        {
+          "ancestorTitles": ["AUTH ADMIN TESTS"],
+          "duration": 6,
+          "failing": false,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "AUTH ADMIN TESTS STC-AUTH-ADMIN-002//B 2FA SMS case (Twilio mock/not available)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "startAt": 1778498102801,
+          "status": "passed",
+          "title": "STC-AUTH-ADMIN-002//B 2FA SMS case (Twilio mock/not available)"
+        }
+      ],
+      "endTime": 1778498102809,
+      "message": "",
+      "name": "D:\\Users\\users\\Desktop\\api-testing-supertest\\Tests\\Auth\\auth.admin.test.js",
+      "startTime": 1778498101756,
+      "status": "passed",
+      "summary": ""
+    }
+  ],
+  "wasInterrupted": false
+}
